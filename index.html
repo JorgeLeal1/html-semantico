@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portafolio de Jorge Leal- Desarrollador Web Fullstack">
+    <title>Mi Portafolio - Desarrollador Web</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+        header {
+            background: #2c3e50;
+            color: white;
+            padding: 2rem;
+            text-align: center;
+        }
+        nav {
+            background: #34495e;
+            padding: 1rem;
+        }
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 0.5rem 1rem;
+            border-radius: 4px;
+            transition: background 0.3s;
+        }
+        nav a:hover {
+            background: #3498db;
+        }
+        main {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        section {
+            margin-bottom: 3rem;
+        }
+        .hero {
+            text-align: center;
+            background: #ecf0f1;
+            padding: 3rem;
+            border-radius: 8px;
+        }
+        .proyectos {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+        .proyecto {
+            border: 1px solid #ddd;
+            padding: 1rem;
+            border-radius: 8px;
+        }
+        form {
+            max-width: 500px;
+            margin: 0 auto;
+            display: grid;
+            gap: 1rem;
+        }
+        label {
+            font-weight: bold;
+        }
+        input, textarea, select {
+            width: 100%;
+            padding: 0.5rem;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+        }
+        button {
+            background: #3498db;
+            color: white;
+            padding: 0.75rem;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+        button:hover {
+            background: #2980b9;
+        }
+        footer {
+            background: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 1rem;
+            margin-top: 3rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Jorge Leal</h1>
+        <p>Desarrollador Web Fullstack</p>
+    </header>
+    <nav aria-label="Navegación principal">
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#sobre-mi">Sobre Mí</a></li>
+            <li><a href="#proyectos">Proyectos</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+    <main>
+        <section id="inicio" class="hero">
+            <h2>Bienvenido a Mi Portafolio</h2>
+            <p>Creo aplicaciones web modernas y funcionales con las últimas tecnologías.</p>
+            <a href="#contacto"><button>Contáctame</button></a>
+        </section>
+        <section id="sobre-mi">
+            <h2>Sobre Mí</h2>
+            <article>
+                <p>
+                    Soy un desarrollador web fullstack con varios años de experiencia en la creación de aplicaciones que no solo son robustas y mantenibles, 
+                    sino que también están diseñadas para resolver necesidades reales del negocio. Me entusiasma aprender nuevas tecnologías y siempre busco formas
+                    de optimizar procesos. Disfruto trabajando en soluciones que integran tanto el frontend como el backend, creando interfaces que son claras, 
+                    intuitivas y eficientes. Además, me apasiona desarrollar sistemas escalables que realmente aporten valor. Me considero una persona proactiva y 
+                    autodidacta, siempre orientada a resultados y buscando la mejor manera de hacer las cosas.
+                </p>
+                <h3>Habilidades</h3>
+                <ul>
+                    <li>HTML5, CSS3, JavaScript ES6+</li>
+                    <li>React, Node.js, Express</li>
+                    <li>Java, Laravel</li>
+                    <li>SQL, MySql</li>
+                    <li>Git, GitHub</li>
+                </ul>
+            </article>
+        </section>
+        <section id="proyectos">
+            <h2>Mis Proyectos</h2>
+            <div class="proyectos">
+                <article class="proyecto">
+                    <h3>Sistema Urgencia Adulto</h3>
+                    <p>Este sistema está diseñado para gestionar el área de urgencias de pacientes adultos. Su objetivo es facilitar el registro de atenciones, 
+                        mantener un seguimiento clínico efectivo, administrar las categorías de ingreso y asignar camas de manera eficiente. Además, optimiza
+                        el flujo de trabajo entre médicos, enfermeros y personal administrativo. Una de las características destacadas es su integración con AS400, lo que 
+                        permite leer y actualizar información hospitalaria en tiempo real.</p>
+                    <p><strong>Tecnologías:</strong> Laravel, Bootstrap, Jquery, Sql, As400</p>
+                </article>
+                <article class="proyecto">
+                    <h3>Sistema de traspaso de archivo de facturación electrónica en AS400</h3>
+                    <p>Desarrollé un módulo automatizado que se encarga de procesar archivos de facturación electrónica. Este sistema valida la estructura
+                        de los archivos, corrige inconsistencias en AS400 para su integración con los sistemas contables externos. 
+                        Gracias a esta solución, se han reducido significativamente los tiempos manuales y se han disminuido los errores operativos.
+                    </p>
+                    <p><strong>Tecnologías:</strong> Laravel, Sql, As400</p>
+                </article>
+                <article class="proyecto">
+                    <h3>Clima</h3>
+                    <p>Esta aplicación permite consultar el clima actual y los pronósticos utilizando una API REST. 
+                        Ofrece funciones como búsqueda por ciudad, historial de búsquedas y una visualización clara de datos como temperatura, 
+                        humedad, velocidad del viento y condiciones climáticas. Es un proyecto ideal para practicar el consumo de APIs y diseñar interfaces 
+                        limpias y atractivas.</p>
+                    <p><strong>Tecnologías:</strong> Java, API REST</p>
+                </article>
+            </div>
+        </section>
+        <section id="contacto">
+            <h2 style="text-align:center">Contacto</h2>
+            <form action="/contacto" method="POST" aria-label="Formulario de contacto">
+                <fieldset>
+                    <legend>Envíame un Mensaje</legend>
+                    <label for="nombre">Nombre completo:</label>
+                    <input type="text" id="nombre" name="nombre" required minlength="2">
+                    <label for="email">Correo electrónico:</label>
+                    <input type="email" id="email" name="email" required>
+                    <label for="telefono">Teléfono:</label>
+                    <input type="tel" id="telefono" name="telefono" pattern="[0-9]{9}">
+                    <label for="asunto">Asunto:</label>
+                    <select id="asunto" name="asunto" required>
+                        <option value="">Seleccionar...</option>
+                        <option value="proyecto">Consulta sobre proyecto</option>
+                        <option value="colaboracion">Propuesta de colaboración</option>
+                        <option value="empleo">Oportunidad laboral</option>
+                        <option value="otro">Otro</option>
+                    </select>
+                    <label for="mensaje">Mensaje:</label>
+                    <textarea id="mensaje" name="mensaje" rows="5" required minlength="10"></textarea>
+                    <label>
+                        <input type="checkbox" name="newsletter" value="si">
+                        Suscribirme al newsletter
+                    </label>
+                </fieldset>
+                <button type="submit">Enviar Mensaje</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; <span id="current-year"></span> Jorge Leal. Todos los derechos reservados.</p>
+        <p>
+            <a href="https://github.com/JorgeLeal1" target="_blank">GitHub</a> |
+            <a href="https://www.linkedin.com/in/jorge-leal-a72a58b7/" target="_blank">LinkedIn</a>
+        </p>
+    </footer>
+    <script>
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
